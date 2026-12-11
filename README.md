@@ -12,6 +12,9 @@ A web app that predicts whether an Amazon Alexa review is positive or negative.
 
 ## Run locally
 
+    pip install -r requirements.txt
+    python -m streamlit run app.py
+
 ## Known limitation
 
 Negation such as "not bad" can be misclassified.
