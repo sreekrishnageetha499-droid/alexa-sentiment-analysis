@@ -30,3 +30,4 @@ if st.button("Predict"):
             st.error(f"{label} ({confidence:.1f}% confidence)")
 
 st.caption("Model: Bag-of-words + Logistic Regression. Known limitation: negation such as 'not bad' can be misclassified.")
+# test change
